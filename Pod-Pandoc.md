@@ -18,10 +18,25 @@ Pod::Pandoc is an attempt to unify and extend Pod converting based on the [Pando
 EXAMPLES
 ========
 
-…
+The [GitHub wiki of this project](https://github.com/nichtich/Pod-Pandoc/wiki) is filled with wiki pages based on the documentation of each Perl module. The wiki pages are created with [pod2pandoc](pod2pandoc "wikilink") as following:
 
-REQUIRMENTS
-===========
+      pod2pandoc lib/ script/ wiki/ --ext md --index Home --wiki -t markdown_github
+
+The documentation can be published in a similar way via GitHub pages (after enabling this feature in your repository setting):
+
+      pod2pandoc lib/ script/ docs --ext md --wiki -t markdown_github
+
+For generation of documentation with Sphinx we need reStructureText format. The index file and a configuration file `conf.py` need to be created manually. Links between files further need to be adjusted because Pandoc does not support wikilinks in rst output format:
+
+      pod2pandoc lib/ script/ docs/ --index 0 --ext rst --wiki -t rst --standalone
+      cd docs
+      perl -pi -e 's/`([^`]+) <([^>]+)>`__/-e "$2.rst" ? ":doc:`$1 <$2>`" : "`$1 <$2>`__"/e' *.rst
+      make html
+
+The result is published at <http://pod-pandoc.readthedocs.io/>.
+
+REQUIREMENTS
+============
 
 Installation of this module does not require Pandoc but it is required to make actual use of it. See <http://pandoc.org/installing.html> for installation.
 

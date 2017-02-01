@@ -42,10 +42,10 @@ parse\_file( $filename | \*INPUT )
 
 Reads Pod from file or filehandle and convert it to a [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document). The filename is put into document metadata field `file` and the module name. The NAME section, if given, is additionally split into metadata fields `title` and `subtitle`.
 
-parse\_and\_merge( @files\_or\_modules )
-----------------------------------------
+parse\_module( $module )
+------------------------
 
-Reads Pod from files or modules given by name and merges them into one [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) by concatenation.
+Reads Pod from a module given by name such as `"Pod::Pandoc"`.
 
 parse\_string( $string )
 ------------------------
@@ -61,6 +61,11 @@ parse\_modules( $directory, \[ quiet =&gt; 0|1 \] )
 ---------------------------------------------------
 
 Same as method `parse_dir` but returns a [Pod::Simple::Pandoc::Modules](https://metacpan.org/pod/Pod::Simple::Pandoc::Modules) instance that maps module names to [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) instances. The source directory can also be specified with option `source`. Option `quiet` disables warnings for skipped files.
+
+parse\_and\_merge( @files\_or\_modules )
+----------------------------------------
+
+Reads Pod from files or modules given by name and merges them into one [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) by concatenation.
 
 MAPPING
 =======
