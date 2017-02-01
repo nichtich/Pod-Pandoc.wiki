@@ -10,10 +10,20 @@ The Plain Old Documentation format (Pod) is a markup language used to document P
 
 Pod::Pandoc is an attempt to unify and extend Pod converting based on the [Pandoc](http://pandoc.org/) document converter. Pandoc supports more document formats in a more detailled and uniform way than any set of Perl modules will ever do. For this reason Pod::Pandoc provides methods to convert Pod to the Pandoc document model for further processing with Pandoc:
 
--   [pod2pandoc](https://metacpan.org/pod/pod2pandoc) is a command line script to convert Pod to any format supported by Pandoc
--   [App::pod2pandoc](App-pod2pandoc "wikilink") provides functionality of [pod2pandoc](https://metacpan.org/pod/pod2pandoc) to be used in Perl code
+-   [pod2pandoc](pod2pandoc "wikilink") is a command line script to convert Pod to any format supported by Pandoc
+-   [App::pod2pandoc](App-pod2pandoc "wikilink") provides functionality of [pod2pandoc](pod2pandoc "wikilink") to be used in Perl code
 -   [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") can parse Pod to the abstract document model of Pandoc
 -   [Pod::Pandoc::Modules](Pod-Pandoc-Modules "wikilink") holds a set of Pod documents of Perl modules
+
+EXAMPLES
+========
+
+…
+
+REQUIRMENTS
+===========
+
+Installation of this module does not require Pandoc but it is required to make actual use of it. See <http://pandoc.org/installing.html> for installation.
 
 SEE ALSO
 ========

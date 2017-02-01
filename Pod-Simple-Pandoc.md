@@ -21,7 +21,7 @@ DESCRIPTION
 
 This module converts Pod format documentation ([perlpod](https://metacpan.org/pod/perlpod)) to the document model used by [Pandoc](http://pandoc.org/). The result object can be accessed with methods of [Pandoc::Elements](https://metacpan.org/pod/Pandoc::Elements) and emitted as JSON for further processing to other document formats (HTML, Markdown, LaTeX, PDF, EPUB, docx, ODT, man…).
 
-The command line script [pod2pandoc](https://metacpan.org/pod/pod2pandoc) makes use of this module, for instance to directly convert to PDF:
+The command line script [pod2pandoc](pod2pandoc "wikilink") makes use of this module, for instance to directly convert to PDF:
 
       pod2pandoc input.pod -o output.pdf
 
@@ -79,9 +79,9 @@ Some examples of links of different kinds:
 
 <http://example.org/>
 
-[pod2pandoc](https://metacpan.org/pod/pod2pandoc)
+[pod2pandoc](pod2pandoc "wikilink")
 
-["OPTIONS" in pod2pandoc](https://metacpan.org/pod/pod2pandoc#OPTIONS)
+[pod2pandoc](pod2pandoc#OPTIONS "wikilink")
 
 [perl(1)](http://linux.die.net/man/1/perl)
 
@@ -91,7 +91,7 @@ Some examples of links of different kinds:
 
 Link text can contain formatting codes:
 
-[the `pod2pandoc` script](https://metacpan.org/pod/pod2pandoc)
+[pod2pandoc](pod2pandoc "wikilink")
 
 Internal links are not supported yet:
 
