@@ -31,8 +31,8 @@ Create GitHub Wiki pages:
 METHODS
 =======
 
-serialize ( \[ $dir \] \[, \\%options \] \[, @args \] )
--------------------------------------------------------
+serialize ( [ \$dir ] [, \\%options ] [, @args ] )
+--------------------------------------------------
 
 Serialize a set of modules into a given directory.
 

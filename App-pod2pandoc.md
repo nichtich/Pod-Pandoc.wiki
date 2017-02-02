@@ -29,8 +29,8 @@ This module implements the command line script [pod2pandoc](pod2pandoc "wikilink
 FUNCTIONS
 =========
 
-pod2pandoc( \\@input, \[ \\%options, \] \\@arguments )
-------------------------------------------------------
+pod2pandoc( \\@input, [ \\%options, ] \\@arguments )
+----------------------------------------------------
 
 Processed input files with given options (`data-sections`, `podurl`, `ext`, `wiki`, `update`, and `quiet`, see script [pod2pandoc](pod2pandoc "wikilink") for documentation) . Additional arguments are passed to `pandoc` executable via module [Pandoc](https://metacpan.org/pod/Pandoc).
 

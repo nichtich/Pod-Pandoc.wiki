@@ -37,28 +37,28 @@ Base URL to link Perl module names to. Set to <https://metacpan.org/pod/> by def
 METHODS
 =======
 
-parse\_file( $filename | \*INPUT )
-----------------------------------
+parse\_file( \$filename | \*INPUT )
+-----------------------------------
 
 Reads Pod from file or filehandle and convert it to a [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document). The filename is put into document metadata field `file` and the module name. The NAME section, if given, is additionally split into metadata fields `title` and `subtitle`.
 
-parse\_module( $module )
-------------------------
+parse\_module( \$module )
+-------------------------
 
 Reads Pod from a module given by name such as `"Pod::Pandoc"`.
 
-parse\_string( $string )
-------------------------
+parse\_string( \$string )
+-------------------------
 
 Reads Pod from string and convert it to a [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document). Also sets metadata fields `title` and `subtitle`.
 
-parse\_dir( $directory )
-------------------------
+parse\_dir( \$directory )
+-------------------------
 
 Recursively looks for `.pm` and `.pod` files in a given directory and parses them. Returns a hash reference with filenames mapped to [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) objects. Each document is enriched with metadata fields `base` (relative path from each file to the base directory) in addition to `file`, `title`, and `subtitle`.
 
-parse\_modules( $directory, \[ quiet =&gt; 0|1 \] )
----------------------------------------------------
+parse\_modules( \$directory, [ quiet =\> 0|1 ] )
+------------------------------------------------
 
 Same as method `parse_dir` but returns a [Pod::Simple::Pandoc::Modules](https://metacpan.org/pod/Pod::Simple::Pandoc::Modules) instance that maps module names to [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) instances. The source directory can also be specified with option `source`. Option `quiet` disables warnings for skipped files.
 

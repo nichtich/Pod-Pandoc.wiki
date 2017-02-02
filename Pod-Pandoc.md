@@ -58,7 +58,7 @@ This module makes obsolete several specialized `Pod::Simple::...` modules such a
 AUTHOR
 ======
 
-Jakob Voß &lt;jakob.voss@gbv.de&gt;
+Jakob Voß \<jakob.voss@gbv.de\>
 
 COPYRIGHT AND LICENSE
 =====================
