@@ -29,7 +29,7 @@ OPTIONS
 =======
 
 data-sections  
-Parse [data sections](#data-sections) of pandoc input formats with [Pandoc](https://metacpan.org/pod/Pandoc) and merge them into the document (disabled by default).
+Parse [data sections](#data-sections) of pandoc input formats with [Pandoc](https://metacpan.org/pod/Pandoc) and merge them into the document (instead of passing them as `RawBlock`).
 
 podurl  
 Base URL to link Perl module names to. Set to <https://metacpan.org/pod/> by default.
@@ -139,9 +139,11 @@ Verbatim sections
 Data sections
 -------------
 
-Data sections with target `html` or `latex` are passed as `RawBlock`. `HTML`, `LaTeX`, `TeX`, and `tex` are recognized as alias.
+Data sections are passed as `RawBlock`. `HTML`, `LaTeX`, `TeX`, and `tex` are recognized as alias for `html` and `tex`.
 
-With option `parse-data-sections` additional targets supported by pandoc as input format (`markdown`, `markdown_github`, `rst`…) are parsed with [Pandoc](https://metacpan.org/pod/Pandoc) and merged into the result document.
+With option `parse-data-sections` targets supported by pandoc as input format (`markdown`, `markdown_github`, `rst`…) are parsed with [Pandoc](https://metacpan.org/pod/Pandoc) and merged into the result document.
+
+### Examples
 
 <p>
   HTML is passed through
