@@ -1,3 +1,5 @@
+This is automatically updated!
+
 [App::pod2pandoc](App-pod2pandoc "wikilink")
 
 [Pod::Pandoc](Pod-Pandoc "wikilink")
