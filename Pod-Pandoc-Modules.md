@@ -18,18 +18,13 @@ Module to serialize Pod from a set of parsed Perl or Pod files. Can be configure
 
 See [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") for how to create instances of this module.
 
-EXAMPLES
-========
-
-Create GitHub Wiki pages:
-
-        $modules->serialize(
-            { dir => 'wiki', ext => 'md', index => 'Home', wiki => 1 },
-            ...
-        );
-
 METHODS
 =======
+
+add( \$name =\> \$doc )
+-----------------------
+
+Add a module given as [Pandoc::Document](https://metacpan.org/pod/Pandoc::Document) unless a module of same `$name` already exists. As an exception a parsed [.pod](https://metacpan.org/pod/.pod) file will override a parsed [.pm](https://metacpan.org/pod/.pm) file. The document title is set to the module name if missing.
 
 serialize ( [ \$dir ] [, \\%options ] [, @args ] )
 --------------------------------------------------
