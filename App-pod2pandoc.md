@@ -32,7 +32,7 @@ FUNCTIONS
 pod2pandoc( \\@input, [ \\%options, ] \\@arguments )
 ----------------------------------------------------
 
-Processed input files with given options (`data-sections`, `podurl`, `ext`, `wiki`, `update`, and `quiet`, see script [pod2pandoc](pod2pandoc "wikilink") for documentation) . Additional arguments are passed to `pandoc` executable via module [Pandoc](https://metacpan.org/pod/Pandoc).
+Processed input files with given [pod2pandoc](pod2pandoc "wikilink") options (`data-sections`, `podurl`, `ext`, `wiki`, `meta`, `update`, and `quiet`) . Additional arguments are passed to `pandoc` executable via module [Pandoc](https://metacpan.org/pod/Pandoc).
 
 Input can be either files and/or module names or directories to recursively search for `.pm` and `.pod` files. If no input is specified, Pod is read from STDIN. When processing directories, the last input directory is used as output directory.
 

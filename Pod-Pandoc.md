@@ -24,7 +24,12 @@ OUTLINE
 -   [pod2pandoc](pod2pandoc "wikilink") is a command line script to convert Pod to any format supported by Pandoc
 -   [App::pod2pandoc](App-pod2pandoc "wikilink") provides functionality of [pod2pandoc](pod2pandoc "wikilink") to be used in Perl code
 -   [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") can parse Pod to the abstract document model of Pandoc
--   [Pod::Pandoc::Modules](Pod-Pandoc-Modules "wikilink") holds a set of Pod documents of Perl modules
+-   [Pod::Pandoc::Modules](Pod-Pandoc-Modules "wikilink") manages a set of Pod documents of Perl modules
+
+REQUIREMENTS
+============
+
+Installation of this module does not require Pandoc but it is required to make actual use of it. See <http://pandoc.org/installing.html> for installation.
 
 EXAMPLES
 ========
@@ -34,7 +39,7 @@ GitHub wiki and Sphinx documentation are automatically build on each commit to t
 GitHub wiki
 -----------
 
-The [GitHub wiki of this project](https://github.com/nichtich/Pod-Pandoc/wiki) is automatically populated with its module documentation. Wiki pages are created with [pod2pandoc](pod2pandoc "wikilink") as following (see script `update-wiki.sh`:
+The [GitHub wiki of this project](https://github.com/nichtich/Pod-Pandoc/wiki) is automatically populated with its module documentation. Wiki pages are created with [pod2pandoc](pod2pandoc "wikilink") as following (see script `update-wiki.sh`):
 
       pod2pandoc lib/ script/ wiki/ --ext md --index Home --wiki -t markdown_github
 
@@ -47,12 +52,7 @@ The [Sphinx documentation generator](https://sphinx-doc.org/) recommends documen
       perl -pi -e 's/`([^`]+) <([^>]+)>`__/-e "$2.rst" ? ":doc:`$1 <$2>`" : "`$1 <$2>`__"/e' docs/*.rst
       make -C docs html
 
-The result is published automatically at <http://pod-pandoc.rtfd.io/>.
-
-REQUIREMENTS
-============
-
-Installation of this module does not require Pandoc but it is required to make actual use of it. See <http://pandoc.org/installing.html> for installation.
+The result is published automatically at <http://pod-pandoc.rtfd.io/en/latest/Pod-Pandoc.html>.
 
 SEE ALSO
 ========
