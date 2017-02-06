@@ -42,7 +42,7 @@ Output file extension when processing a directory. Default: `html`
 Index file name when processing a directory. Disable with `0`
 
 --wiki  
-Create wikilinks and flat files when processing a directory
+Create wikilinks when processing a directory
 
 --update  
 Only process when input file is newer then output file
