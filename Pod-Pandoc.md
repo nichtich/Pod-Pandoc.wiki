@@ -23,13 +23,13 @@ OUTLINE
 
 -   [pod2pandoc](pod2pandoc "wikilink") is a command line script to convert Pod to any format supported by Pandoc
 -   [App::pod2pandoc](App-pod2pandoc "wikilink") provides functionality of [pod2pandoc](pod2pandoc "wikilink") to be used in Perl code
--   [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") can parse Pod to the abstract document model of Pandoc
+-   [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") converts Pod to the abstract document model of Pandoc
 -   [Pod::Pandoc::Modules](Pod-Pandoc-Modules "wikilink") manages a set of Pod documents of Perl modules
 
 REQUIREMENTS
 ============
 
-Installation of this module does not require Pandoc but it is required to make actual use of it. See <http://pandoc.org/installing.html> for installation.
+Installation of this module does not require Pandoc but it is needed to make actual use of it. See <http://pandoc.org/installing.html> for installation.
 
 EXAMPLES
 ========
