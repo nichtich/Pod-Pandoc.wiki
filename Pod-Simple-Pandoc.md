@@ -43,7 +43,7 @@ Reads Pod from file or filehandle and convert it to a [Pandoc::Document](https:/
 parse\_module( \$module )
 -------------------------
 
-Reads Pod from a module given by name such as `"Pod::Pandoc"`.
+Reads Pod from a module given by name such as `"Pod::Pandoc"` or by URL.
 
 parse\_string( \$string )
 -------------------------
