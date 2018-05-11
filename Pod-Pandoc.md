@@ -1,17 +1,3 @@
-NAME
-====
-
-Pod::Pandoc - process Plain Old Documentation format with Pandoc
-
-# STATUS
-
-[![Unix Build Status](https://travis-ci.org/nichtich/Pod-Pandoc.svg)](https://travis-ci.org/nichtich/Pod-Pandoc)
-[![Windows Build status](https://ci.appveyor.com/api/projects/status/lfskwt20v0ofj5ix?svg=true)](https://ci.appveyor.com/project/nichtich/pod-pandoc)
-[![Coverage Status](https://coveralls.io/repos/nichtich/Pod-Pandoc/badge.svg)](https://coveralls.io/r/nichtich/Pod-Pandoc)
-[![Kwalitee Score](http://cpants.cpanauthors.org/dist/Pod-Pandoc.png)](http://cpants.cpanauthors.org/dist/Pod-Pandoc)
-[![Code Climate Issue Count](https://codeclimate.com/github/nichtich/Pod-Pandoc/badges/issue_count.svg)](https://codeclimate.com/github/nichtich/Pod-Pandoc)
-[![Documentation Status](https://readthedocs.org/projects/pod-pandoc/badge/?version=latest)](http://pod-pandoc.readthedocs.io/?badge=latest)
-
 DESCRIPTION
 ===========
 
@@ -22,20 +8,35 @@ Pod::Pandoc is an attempt to unify and extend Pod converting based on the [Pando
 OUTLINE
 =======
 
--   [pod2pandoc](pod2pandoc "wikilink") is a command line script to convert Pod to any format supported by Pandoc
--   [App::pod2pandoc](App-pod2pandoc "wikilink") provides functionality of [pod2pandoc](pod2pandoc "wikilink") to be used in Perl code
--   [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") converts Pod to the abstract document model of Pandoc
--   [Pod::Pandoc::Modules](Pod-Pandoc-Modules "wikilink") manages a set of Pod documents of Perl modules
+-   [pod2pandoc](pod2pandoc "wikilink") is a command line script to convert Pod to any format supported by Pandoc.
+-   [App::pod2pandoc](App-pod2pandoc "wikilink") provides functionality of [pod2pandoc](pod2pandoc "wikilink") to be used in Perl code.
+-   [Pod::Simple::Pandoc](Pod-Simple-Pandoc "wikilink") converts Pod to the abstract document model of Pandoc.
+-   [Pod::Pandoc::Modules](Pod-Pandoc-Modules "wikilink") manages a set of Pod documents of Perl modules.
 
 REQUIREMENTS
 ============
 
 Installation of this module does not require Pandoc but it is needed to make actual use of it. See <http://pandoc.org/installing.html> for installation.
 
-EXAMPLES
-========
+USAGE EXAMPLES
+==============
 
-GitHub wiki and Sphinx documentation are automatically build on each commit to the `master` branch (see script `deploy.sh`).
+Replace [pod2html](https://metacpan.org/pod/pod2html)
+-----------------------------------------------------
+
+      # pod2html --infile=input.pm --css=style.css --title=TITLE > output.html
+      pod2pandoc input.pm --css=style.css --toc --name -o output.html
+
+Pandoc option `--toc` corresponds to pod2html option `--index` and is disabled by default. pod2pandoc adds title and subtitle from NAME section.
+
+Replace [pod2markdown](https://metacpan.org/pod/pod2markdown)
+-------------------------------------------------------------
+
+      # pod2markdown input.pod
+      pod2pandoc input.pod -t markdown
+
+      # pod2markdown input.pod output.md
+      pod2pandoc input.pod -o output.md
 
 GitHub wiki
 -----------

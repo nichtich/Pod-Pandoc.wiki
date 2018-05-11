@@ -1,8 +1,3 @@
-NAME
-====
-
-Pod::Simple::Pandoc - convert Pod to Pandoc document model
-
 SYNOPSIS
 ========
 
@@ -30,7 +25,7 @@ parse
 Parse Pod [data sections](#data-sections) with [Pandoc](https://metacpan.org/pod/Pandoc) and merge them into the document instead of passing them as `RawBlock`. Use `*` to parse all formats supported by pandoc as input format. Expects an array reference otherwise.
 
 podurl  
-Base URL to link Perl module names to. Set to <https://metacpan.org/pod/> by default.
+Base URL to link Perl module names to. Set to <https://metacpan.org/pod/> by default. A false value disables linking external modules and wraps module names in `Span` elements instead. All module names are marked up with class `perl-module`.
 
 METHODS
 =======
@@ -95,8 +90,6 @@ Some examples of links of different kinds:
 Link text can contain formatting codes:
 
 [pod2pandoc](pod2pandoc "wikilink")
-
-Internal links are not supported yet:
 
 ["MAPPING"](#mapping)
 
